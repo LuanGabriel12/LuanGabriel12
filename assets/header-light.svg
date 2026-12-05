@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-labelledby="title desc">
+<title id="title">Luan Gabriel — AI, data and software</title>
+<desc id="desc">A blue and cyan technology-inspired banner with a geometric data network.</desc>
+<defs>
+  <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4faff"/><stop offset="1" stop-color="#e3eef8"/></linearGradient>
+  <linearGradient id="signal" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#007e9b"/><stop offset="1" stop-color="#6244bc"/></linearGradient>
+  <pattern id="mesh" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#39739a" stroke-opacity=".10"/></pattern>
+  <radialGradient id="halo"><stop stop-color="#007e9b" stop-opacity=".16"/><stop offset="1" stop-color="#007e9b" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="960" height="240" rx="18" fill="url(#surface)"/>
+<rect width="960" height="240" rx="18" fill="url(#mesh)"/>
+<circle cx="805" cy="102" r="164" fill="url(#halo)"/>
+<g fill="none" stroke="#077f9e" stroke-opacity=".27" stroke-width="1.4">
+ <path d="M664 176L726 104 791 141 848 70 915 107M726 104L752 47 848 70M791 141L858 184 915 107M664 176L744 199 791 141"/>
+ <circle cx="791" cy="120" r="83" stroke-opacity=".16"/><circle cx="791" cy="120" r="51" stroke-opacity=".16"/>
+</g>
+<g fill="#007e9b" opacity=".65"><circle cx="726" cy="104" r="4"/><circle cx="791" cy="141" r="4"/><circle cx="848" cy="70" r="4"/><circle cx="915" cy="107" r="4"/><circle cx="744" cy="199" r="3"/></g>
+<rect x="45" y="43" width="72" height="4" rx="2" fill="url(#signal)"/>
+<text x="45" y="104" fill="#10243b" font-family="Segoe UI,Arial,sans-serif" font-size="54" font-weight="700" letter-spacing="-.8">Luan Gabriel</text>
+<text x="45" y="160" fill="#3d5871" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="500">AI / ML  ·  DATA  ·  SOFTWARE</text>
+
+<rect x="1" y="1" width="958" height="238" rx="17" fill="none" stroke="#39739a" stroke-opacity=".25"/>
+</svg>
