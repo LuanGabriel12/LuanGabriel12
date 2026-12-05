@@ -86,39 +86,39 @@ AI &amp; Machine Learning undergraduate building projects across **machine learn
     <td width="50%" valign="top">
       <strong><a href="https://github.com/LuanGabriel12/adult-income-classification">Adult Income Classification</a></strong>
       <p>Model evaluation, error analysis and fairness assessment on the Adult Census dataset.</p>
-      <sub>Python · scikit-learn · Fairlearn · 29 documented tests</sub>
+      <p>Python · scikit-learn · Fairlearn<br>29 documented tests</p>
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/LuanGabriel12/online-retail-sales-analysis">Online Retail Sales Analysis</a></strong>
       <p>Customer analytics and RFM segmentation with Decimal precision and reconciliation.</p>
-      <sub>Python · Pandas · 29 documented tests</sub>
+      <p>Python · Pandas<br>29 documented tests</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/LuanGabriel12/automacao-relatorio-vendas">Sales Automation Engine</a></strong>
       <p>Sales reporting pipeline with validation and 11 reconciliation checks.</p>
-      <sub>Python · Pandas · 46 documented tests</sub>
+      <p>Python · Pandas<br>46 documented tests</p>
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/LuanGabriel12/planejamento-pedagogico-web">Planejamento Pedagógico Web</a></strong>
       <p>Teaching-plan workflow prototype with simulated roles and local persistence.</p>
-      <sub>React · TypeScript · <a href="https://planejamento-pedagogico-web.pages.dev/">V1 demo</a>; the repository contains V2. No real authentication.</sub>
+      <p>React · TypeScript · <a href="https://planejamento-pedagogico-web.pages.dev/">V1 demo</a><br>V2 runs locally; no real authentication. Not for real school data.</p>
     </td>
   </tr>
 </table>
 
 ## Technology stack
 
-**Programming Languages** · <img src="./assets/icons/python.svg" alt="" width="22" height="22"> Python &nbsp; <img src="./assets/icons/typescript.svg" alt="" width="22" height="22"> TypeScript &nbsp; <img src="./assets/icons/cplusplus.svg" alt="" width="22" height="22"> C++ &nbsp; · &nbsp; SQL / T-SQL
+**Programming Languages** · <img src="./assets/icons/python.svg" alt="" width="22" height="22">&nbsp;Python &nbsp; <img src="./assets/icons/typescript.svg" alt="" width="22" height="22">&nbsp;TypeScript &nbsp; <img src="./assets/icons/cplusplus.svg" alt="" width="22" height="22">&nbsp;C++ &nbsp; · &nbsp; SQL / T-SQL
 
-**Artificial Intelligence &amp; Machine Learning** · <img src="./assets/icons/scikitlearn.svg" alt="" width="22" height="22"> scikit-learn &nbsp; <img src="./assets/icons/googlegemini.svg" alt="" width="22" height="22"> Gemini API &nbsp; · &nbsp; Fairlearn
+**Artificial Intelligence &amp; Machine Learning** · <img src="./assets/icons/scikitlearn.svg" alt="" width="22" height="22">&nbsp;scikit-learn &nbsp; <img src="./assets/icons/googlegemini.svg" alt="" width="22" height="22">&nbsp;Gemini API &nbsp; · &nbsp; Fairlearn
 
-**Data Engineering &amp; Analytics** · <img src="./assets/icons/pandas.svg" alt="" width="22" height="22"> Pandas &nbsp; · &nbsp; SQL Server &nbsp; · &nbsp; Power BI / DAX &nbsp; · &nbsp; Decimal
+**Data Engineering &amp; Analytics** · <img src="./assets/icons/pandas.svg" alt="" width="22" height="22">&nbsp;Pandas &nbsp; · &nbsp; SQL Server &nbsp; · &nbsp; Power BI / DAX &nbsp; · &nbsp; Decimal
 
-**Software Engineering &amp; Testing** · <img src="./assets/icons/fastapi.svg" alt="" width="22" height="22"> FastAPI &nbsp; <img src="./assets/icons/react.svg" alt="" width="22" height="22"> React &nbsp; <img src="./assets/icons/pytest.svg" alt="" width="22" height="22"> Pytest &nbsp; <img src="./assets/icons/vitest.svg" alt="" width="22" height="22"> Vitest &nbsp; · &nbsp; Pydantic / Zod
+**Software Engineering &amp; Testing** · <img src="./assets/icons/fastapi.svg" alt="" width="22" height="22">&nbsp;FastAPI &nbsp; <img src="./assets/icons/react.svg" alt="" width="22" height="22">&nbsp;React &nbsp; <img src="./assets/icons/pytest.svg" alt="" width="22" height="22">&nbsp;Pytest &nbsp; <img src="./assets/icons/vitest.svg" alt="" width="22" height="22">&nbsp;Vitest &nbsp; · &nbsp; Pydantic / Zod
 
-**Development Tools &amp; Infrastructure** · <img src="./assets/icons/git.svg" alt="" width="22" height="22"> Git &nbsp; <img src="./assets/icons/githubactions.svg" alt="" width="22" height="22"> GitHub Actions &nbsp; · &nbsp; Cloudflare Pages
+**Development Tools &amp; Infrastructure** · <img src="./assets/icons/git.svg" alt="" width="22" height="22">&nbsp;Git &nbsp; <img src="./assets/icons/githubactions.svg" alt="" width="22" height="22">&nbsp;GitHub Actions &nbsp; · &nbsp; Cloudflare Pages
 
 ## GitHub activity
 
