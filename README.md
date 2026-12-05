@@ -7,97 +7,118 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/luangabrielll"><img src="https://img.shields.io/badge/LinkedIn-Luan%20Gabriel-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn profile"></a>
-  <a href="https://github.com/LuanGabriel12?tab=repositories"><img src="https://img.shields.io/badge/Explore-public%20repositories-233C58?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Public repositories"></a>
+  <a href="https://www.linkedin.com/in/luangabrielll"><strong>LinkedIn &amp; contact</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#selected-work"><strong>Selected work</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#technology-stack"><strong>Technology stack</strong></a>
 </p>
 
-## About
+AI &amp; Machine Learning undergraduate building projects across **machine learning, data analytics and software engineering**. I focus on reproducible workflows, clear validation and practical interfaces.
 
-I'm an Artificial Intelligence and Machine Learning undergraduate interested in **AI/ML engineering, data engineering and software engineering**. I build portfolio projects with Python, SQL and TypeScript, focusing on reproducible analysis, clear validation and automated tests.
+- **Education** · AI and Machine Learning, UNIASSELVI · expected July 2027
+- **Experience** · IT / AI internship at Potenza Indústria: predictive maintenance prototype using simulated data, Python, C++/Arduino, PowerShell, exploratory analysis and PCA.
+- **Availability** · Seeking a 4- or 6-hour technology internship in Lages, Brazil, or remote.
 
-- **Education:** AI and Machine Learning at UNIASSELVI · expected graduation: July 2027.
-- **Experience:** IT / AI internship at Potenza Indústria, where I developed a predictive maintenance prototype using simulated data, Python, C++/Arduino, PowerShell, exploratory analysis and PCA.
-- **Currently seeking:** a 4- or 6-hour technology internship · Lages, Brazil or remote.
+---
 
-## Selected projects
+## Selected work
+
+### 01 &nbsp; [Customer Churn Intelligence](https://github.com/LuanGabriel12/customer-churn-ml)
+
+**Problem** · Help prioritize customers at risk of leaving a subscription service.
+
+**Approach** · A leakage-aware scikit-learn pipeline, commercial risk analysis and a FastAPI service with validated individual and batch predictions.
+
+**Evidence** · On the historical test split: **80.55% accuracy and 55.88% recall**. The repository documents 60 automated tests and explains the limits of the reused split and the model's false negatives.
+
+**Stack** · Python · Pandas · scikit-learn · FastAPI · Pydantic · Pytest
+
+<a href="https://github.com/LuanGabriel12/customer-churn-ml/actions/workflows/ci.yml"><img src="https://github.com/LuanGabriel12/customer-churn-ml/actions/workflows/ci.yml/badge.svg?branch=main" alt="Customer Churn CI status"></a>
+&nbsp; [Repository and methodology](https://github.com/LuanGabriel12/customer-churn-ml) · [API reference](https://github.com/LuanGabriel12/customer-churn-ml/blob/main/docs/API_REFERENCE.md)
+
+<details>
+  <summary><strong>View the real API documentation</strong></summary>
+  <br>
+  <img src="./assets/customer-churn-api.png" alt="Customer Churn Intelligence Swagger UI showing four documented API endpoints" width="760">
+  <p><sub>Captured locally from the project's API documentation. This is not a hosted demo or a prediction result.</sub></p>
+</details>
+
+### 02 &nbsp; [AI Planning Reviewer](https://github.com/LuanGabriel12/ai-planning-reviewer)
+
+**Problem** · Explore how language models can help educators review fictional lesson plans for clarity and alignment.
+
+**Approach** · A local prototype with structured Zod validation, single-agent and multi-agent workflows, bounded tool use and a reproducible evaluation protocol.
+
+**Evidence** · **72 automated tests with mocks** and a 12-case dry-run evaluation are documented. V2 has no public deployment; its tests do not establish live-model performance.
+
+**Stack** · TypeScript · React · Gemini API · Zod · Vitest
+
+<a href="https://github.com/LuanGabriel12/ai-planning-reviewer/actions/workflows/ci.yml"><img src="https://github.com/LuanGabriel12/ai-planning-reviewer/actions/workflows/ci.yml/badge.svg?branch=main" alt="AI Planning Reviewer CI status"></a>
+&nbsp; [Repository and evaluation](https://github.com/LuanGabriel12/ai-planning-reviewer)
+
+<p>
+  <img src="./assets/ai-planning-reviewer-v2.png" alt="AI Planning Reviewer V2 running locally with its built-in fictional lesson-plan example" width="560">
+  <br><sub>V2 interface captured locally with the built-in fictional example; no model request was made for this capture.</sub>
+</p>
+
+### 03 &nbsp; [Contoso Retail Analytics](https://github.com/LuanGabriel12/contoso-retail-sql-analysis)
+
+**Problem** · Turn a large retail dataset into consistent sales, margin and channel analysis.
+
+**Approach** · T-SQL analysis, dimensional modeling and a three-page Power BI dashboard, with SQL-to-DAX reconciliation.
+
+**Evidence** · **3.41 million FactSales rows** from the synthetic Contoso dataset; the documented SQL and DAX controls reconcile with zero difference.
+
+**Stack** · SQL Server · T-SQL · Power BI · DAX · Star Schema
+
+[Repository and SQL queries](https://github.com/LuanGabriel12/contoso-retail-sql-analysis) · [Reconciliation report](https://github.com/LuanGabriel12/contoso-retail-sql-analysis/blob/main/reports/sql_dax_validation_report.md)
+
+<p>
+  <img src="./assets/contoso-retail-dashboard.png" alt="Contoso Retail executive dashboard in Power BI Desktop, showing sales, profit, channels and categories" width="760">
+  <br><sub>Actual Power BI Desktop report, using synthetic Contoso data. <a href="https://github.com/LuanGabriel12/contoso-retail-sql-analysis/blob/main/reports/01_powerbi_visao_executiva.png">Open full-size capture</a>.</sub>
+</p>
+
+## More projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/LuanGabriel12/customer-churn-ml">Customer Churn ML</a></h3>
-      <p>Churn classification pipeline and FastAPI service with validated inputs and leakage-aware preprocessing.</p>
-      <p><strong>Python · scikit-learn · FastAPI</strong></p>
-      <p><a href="https://github.com/LuanGabriel12/customer-churn-ml/actions/workflows/ci.yml"><img src="https://github.com/LuanGabriel12/customer-churn-ml/actions/workflows/ci.yml/badge.svg?branch=main" alt="Customer Churn CI status"></a> <img src="https://img.shields.io/badge/reported_tests-60-17677B?style=flat-square" alt="60 tests reported"></p>
-      <p><sub>80.55% accuracy on the historical test split; see the repository for recall and limitations.</sub></p>
+      <strong><a href="https://github.com/LuanGabriel12/adult-income-classification">Adult Income Classification</a></strong>
+      <p>Model evaluation, error analysis and fairness assessment on the Adult Census dataset.</p>
+      <p>Python · scikit-learn · Fairlearn<br>29 documented tests</p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/LuanGabriel12/ai-planning-reviewer">AI Planning Reviewer</a></h3>
-      <p>LLM-assisted review of lesson plans with structured validation and single- or multi-agent workflows.</p>
-      <p><strong>TypeScript · React · Zod · Gemini</strong></p>
-      <p><a href="https://github.com/LuanGabriel12/ai-planning-reviewer/actions/workflows/ci.yml"><img src="https://github.com/LuanGabriel12/ai-planning-reviewer/actions/workflows/ci.yml/badge.svg?branch=main" alt="AI Planning Reviewer CI status"></a> <img src="https://img.shields.io/badge/reported_tests-72%20mocked-17677B?style=flat-square" alt="72 mocked tests reported"></p>
-      <p><sub>Automated tests use mocks; they do not establish live-model performance.</sub></p>
+      <strong><a href="https://github.com/LuanGabriel12/online-retail-sales-analysis">Online Retail Sales Analysis</a></strong>
+      <p>Customer analytics and RFM segmentation with Decimal precision and reconciliation.</p>
+      <p>Python · Pandas<br>29 documented tests</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/LuanGabriel12/contoso-retail-sql-analysis">Contoso Retail SQL Analysis</a></h3>
-      <p>Retail analytics using dimensional modeling, T-SQL and a Power BI dashboard.</p>
-      <p><strong>SQL Server · Power BI · DAX</strong></p>
-      <p><img src="https://img.shields.io/badge/FactSales-3.41M%20rows-17677B?style=flat-square" alt="3.41 million FactSales rows"></p>
-      <p><sub>Reported SQL and DAX controls reconcile with zero difference in the documented checks.</sub></p>
+      <strong><a href="https://github.com/LuanGabriel12/automacao-relatorio-vendas">Sales Automation Engine</a></strong>
+      <p>Sales reporting pipeline with validation and 11 reconciliation checks.</p>
+      <p>Python · Pandas<br>46 documented tests</p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/LuanGabriel12/adult-income-classification">Adult Income Classification</a></h3>
-      <p>Classification evaluation, error analysis and fairness assessment on the Adult Census dataset.</p>
-      <p><strong>Python · scikit-learn · Fairlearn</strong></p>
-      <p><a href="https://github.com/LuanGabriel12/adult-income-classification/actions/workflows/ci.yml"><img src="https://github.com/LuanGabriel12/adult-income-classification/actions/workflows/ci.yml/badge.svg?branch=main" alt="Adult Income CI status"></a> <img src="https://img.shields.io/badge/reported_tests-29-17677B?style=flat-square" alt="29 tests reported"></p>
-      <p><sub>48,842 records; five-fold cross-validation on the training set.</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/LuanGabriel12/online-retail-sales-analysis">Online Retail Sales Analysis</a></h3>
-      <p>Customer analytics and RFM segmentation with monetary precision and reconciliation.</p>
-      <p><strong>Python · Pandas · Decimal</strong></p>
-      <p><a href="https://github.com/LuanGabriel12/online-retail-sales-analysis/actions/workflows/ci.yml"><img src="https://github.com/LuanGabriel12/online-retail-sales-analysis/actions/workflows/ci.yml/badge.svg?branch=main" alt="Online Retail CI status"></a> <img src="https://img.shields.io/badge/reported_tests-29-17677B?style=flat-square" alt="29 tests reported"></p>
-      <p><sub>541,909 raw transaction lines; data cleaning and exclusions are documented.</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/LuanGabriel12/automacao-relatorio-vendas">Sales Automation Engine</a></h3>
-      <p>Sales reporting pipeline with input validation, Decimal arithmetic and reconciliation checks.</p>
-      <p><strong>Python · Pandas · Pytest</strong></p>
-      <p><a href="https://github.com/LuanGabriel12/automacao-relatorio-vendas/actions/workflows/ci.yml"><img src="https://github.com/LuanGabriel12/automacao-relatorio-vendas/actions/workflows/ci.yml/badge.svg?branch=main" alt="Sales Automation CI status"></a> <img src="https://img.shields.io/badge/reported_tests-46-17677B?style=flat-square" alt="46 tests reported"></p>
-      <p><sub>Includes synthetic-volume benchmarks and 11 reconciliation checks.</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/LuanGabriel12/planejamento-pedagogico-web">Planejamento Pedagógico Web</a></h3>
-      <p>A teaching-plan workflow prototype with local persistence and simulated roles.</p>
-      <p><strong>React · TypeScript · Vitest</strong></p>
-      <p><a href="https://github.com/LuanGabriel12/planejamento-pedagogico-web/actions/workflows/ci.yml"><img src="https://github.com/LuanGabriel12/planejamento-pedagogico-web/actions/workflows/ci.yml/badge.svg?branch=main" alt="Planejamento Pedagógico CI status"></a></p>
-      <p><sub><a href="https://planejamento-pedagogico-web.pages.dev/">Public demo</a> is V1; the repository contains V2. The prototype has no real authentication and is not suitable for real school data.</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>How I work</h3>
-      <p>Reproducible experiments, documented trade-offs, explicit validation and tests that help make results easier to inspect.</p>
-      <p><a href="https://github.com/LuanGabriel12?tab=repositories">Browse all repositories →</a></p>
+      <strong><a href="https://github.com/LuanGabriel12/planejamento-pedagogico-web">Planejamento Pedagógico Web</a></strong>
+      <p>Teaching-plan workflow prototype with simulated roles and local persistence.</p>
+      <p>React · TypeScript · <a href="https://planejamento-pedagogico-web.pages.dev/">V1 demo</a><br>V2 runs locally; no real authentication. Not for real school data.</p>
     </td>
   </tr>
 </table>
 
-## Technologies
+## Technology stack
 
-**Languages &amp; data**<br>
-<img src="https://skillicons.dev/icons?i=python,typescript,cpp&amp;perline=6" alt="Python, TypeScript and C++" height="42">
-<br><sub>SQL Server · T-SQL · Pandas · Power BI · DAX</sub>
+**Programming Languages**<br><img src="./assets/icons/python.svg" alt="" width="22" height="22">&nbsp;Python &nbsp; <img src="./assets/icons/typescript.svg" alt="" width="22" height="22">&nbsp;TypeScript &nbsp; <img src="./assets/icons/cplusplus.svg" alt="" width="22" height="22">&nbsp;C++ &nbsp; · &nbsp; SQL / T-SQL
 
-**AI &amp; machine learning**<br>
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/Fairlearn-2774AE?style=flat-square" alt="Fairlearn"> <img src="https://img.shields.io/badge/Gemini%20API-5568C9?style=flat-square&amp;logo=googlegemini&amp;logoColor=white" alt="Gemini API">
+**Artificial Intelligence &amp; Machine Learning**<br><img src="./assets/icons/scikitlearn.svg" alt="" width="22" height="22">&nbsp;scikit-learn &nbsp; <img src="./assets/icons/googlegemini.svg" alt="" width="22" height="22">&nbsp;Gemini API &nbsp; · &nbsp; Fairlearn
 
-**Application engineering &amp; quality**<br>
-<img src="https://skillicons.dev/icons?i=fastapi,react,git,github&amp;perline=6" alt="FastAPI, React, Git and GitHub" height="42">
-<br><sub>Pydantic · Zod · Pytest · Vitest · GitHub Actions</sub>
+**Data Engineering &amp; Analytics**<br><img src="./assets/icons/pandas.svg" alt="" width="22" height="22">&nbsp;Pandas &nbsp; · &nbsp; SQL Server &nbsp; · &nbsp; Power BI / DAX &nbsp; · &nbsp; Decimal
+
+**Software Engineering &amp; Testing**<br><img src="./assets/icons/fastapi.svg" alt="" width="22" height="22">&nbsp;FastAPI &nbsp; <img src="./assets/icons/react.svg" alt="" width="22" height="22">&nbsp;React &nbsp; <img src="./assets/icons/pytest.svg" alt="" width="22" height="22">&nbsp;Pytest &nbsp; <img src="./assets/icons/vitest.svg" alt="" width="22" height="22">&nbsp;Vitest &nbsp; · &nbsp; Pydantic / Zod
+
+**Development Tools &amp; Infrastructure**<br><img src="./assets/icons/git.svg" alt="" width="22" height="22">&nbsp;Git &nbsp; <img src="./assets/icons/githubactions.svg" alt="" width="22" height="22">&nbsp;GitHub Actions &nbsp; · &nbsp; Cloudflare Pages
 
 ## GitHub activity
 
@@ -110,3 +131,7 @@ I'm an Artificial Intelligence and Machine Learning undergraduate interested in 
 </p>
 
 <sub>Streak statistics are provided by a third-party service and reflect the contribution data it can access. See the <a href="https://github.com/LuanGabriel12">GitHub contribution graph</a> for the source activity.</sub>
+
+---
+
+<sub>Project screenshots and icon attribution: <a href="./assets/README.md">visual evidence notes</a>. GitHub's contribution graph and pinned repositories appear below this README.</sub>
