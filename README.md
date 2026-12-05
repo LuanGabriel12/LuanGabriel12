@@ -110,15 +110,15 @@ AI &amp; Machine Learning undergraduate building projects across **machine learn
 
 ## Technology stack
 
-**Programming Languages** · <img src="./assets/icons/python.svg" alt="" width="22" height="22">&nbsp;Python &nbsp; <img src="./assets/icons/typescript.svg" alt="" width="22" height="22">&nbsp;TypeScript &nbsp; <img src="./assets/icons/cplusplus.svg" alt="" width="22" height="22">&nbsp;C++ &nbsp; · &nbsp; SQL / T-SQL
+**Programming Languages**<br><img src="./assets/icons/python.svg" alt="" width="22" height="22">&nbsp;Python &nbsp; <img src="./assets/icons/typescript.svg" alt="" width="22" height="22">&nbsp;TypeScript &nbsp; <img src="./assets/icons/cplusplus.svg" alt="" width="22" height="22">&nbsp;C++ &nbsp; · &nbsp; SQL / T-SQL
 
-**Artificial Intelligence &amp; Machine Learning** · <img src="./assets/icons/scikitlearn.svg" alt="" width="22" height="22">&nbsp;scikit-learn &nbsp; <img src="./assets/icons/googlegemini.svg" alt="" width="22" height="22">&nbsp;Gemini API &nbsp; · &nbsp; Fairlearn
+**Artificial Intelligence &amp; Machine Learning**<br><img src="./assets/icons/scikitlearn.svg" alt="" width="22" height="22">&nbsp;scikit-learn &nbsp; <img src="./assets/icons/googlegemini.svg" alt="" width="22" height="22">&nbsp;Gemini API &nbsp; · &nbsp; Fairlearn
 
-**Data Engineering &amp; Analytics** · <img src="./assets/icons/pandas.svg" alt="" width="22" height="22">&nbsp;Pandas &nbsp; · &nbsp; SQL Server &nbsp; · &nbsp; Power BI / DAX &nbsp; · &nbsp; Decimal
+**Data Engineering &amp; Analytics**<br><img src="./assets/icons/pandas.svg" alt="" width="22" height="22">&nbsp;Pandas &nbsp; · &nbsp; SQL Server &nbsp; · &nbsp; Power BI / DAX &nbsp; · &nbsp; Decimal
 
-**Software Engineering &amp; Testing** · <img src="./assets/icons/fastapi.svg" alt="" width="22" height="22">&nbsp;FastAPI &nbsp; <img src="./assets/icons/react.svg" alt="" width="22" height="22">&nbsp;React &nbsp; <img src="./assets/icons/pytest.svg" alt="" width="22" height="22">&nbsp;Pytest &nbsp; <img src="./assets/icons/vitest.svg" alt="" width="22" height="22">&nbsp;Vitest &nbsp; · &nbsp; Pydantic / Zod
+**Software Engineering &amp; Testing**<br><img src="./assets/icons/fastapi.svg" alt="" width="22" height="22">&nbsp;FastAPI &nbsp; <img src="./assets/icons/react.svg" alt="" width="22" height="22">&nbsp;React &nbsp; <img src="./assets/icons/pytest.svg" alt="" width="22" height="22">&nbsp;Pytest &nbsp; <img src="./assets/icons/vitest.svg" alt="" width="22" height="22">&nbsp;Vitest &nbsp; · &nbsp; Pydantic / Zod
 
-**Development Tools &amp; Infrastructure** · <img src="./assets/icons/git.svg" alt="" width="22" height="22">&nbsp;Git &nbsp; <img src="./assets/icons/githubactions.svg" alt="" width="22" height="22">&nbsp;GitHub Actions &nbsp; · &nbsp; Cloudflare Pages
+**Development Tools &amp; Infrastructure**<br><img src="./assets/icons/git.svg" alt="" width="22" height="22">&nbsp;Git &nbsp; <img src="./assets/icons/githubactions.svg" alt="" width="22" height="22">&nbsp;GitHub Actions &nbsp; · &nbsp; Cloudflare Pages
 
 ## GitHub activity
 
