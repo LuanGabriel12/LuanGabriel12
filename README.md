@@ -14,21 +14,44 @@
   <a href="#technology-stack"><strong>Technology stack</strong></a>
 </p>
 
-AI &amp; Machine Learning undergraduate building projects across **machine learning, data analytics and software engineering**. I focus on reproducible workflows, clear validation and practical interfaces.
+AI &amp; Machine Learning student at **UNIASSELVI** (expected graduation: **July 2027**). My portfolio covers data analytics and BI, Python back-end development, API testing and applied machine learning.
 
-- **Education** · AI and Machine Learning, UNIASSELVI · expected July 2027
-- **Experience** · IT / AI internship at Potenza Indústria: predictive maintenance prototype using simulated data, Python, C++/Arduino, PowerShell, exploratory analysis and PCA.
-- **Availability** · Seeking a 4- or 6-hour technology internship in Lages, Brazil, or remote.
+- **Open to:** internships (4 or 6 hours per day), and full-time trainee or junior roles.
+- **Location:** on-site or hybrid in Lages, SC; remote within Brazil.
+- **Start here:** [Contoso · SQL Server, Power BI and DAX](#01--contoso-retail-analytics) · [Churn · Python, FastAPI and tests](#02--customer-churn-intelligence) · [AI Planning Reviewer · TypeScript and Gemini](#03--ai-planning-reviewer).
+- **Internship experience:** worked on a predictive-maintenance prototype at Potenza Indústria using simulated data, C++/Arduino, PowerShell and Python. No industrial deployment.
+
+<sub>PT-BR: estágio de 4 ou 6 horas por dia, ou trainee e júnior em tempo integral. Presencial/híbrido em Lages/SC ou remoto no Brasil.</sub>
 
 ---
 
 ## Selected work
 
-### 01 &nbsp; [Customer Churn Intelligence](https://github.com/LuanGabriel12/customer-churn-ml)
+### 01 &nbsp; [Contoso Retail Analytics](https://github.com/LuanGabriel12/contoso-retail-sql-analysis)
+
+**Problem** · Turn a large retail dataset into consistent sales, margin and channel analysis.
+
+**Approach** · T-SQL analysis, dimensional modeling and a three-page Power BI dashboard, with SQL-to-DAX reconciliation.
+
+**Evidence** · **3.41 million FactSales rows** from the synthetic Contoso dataset; the six documented SQL-to-DAX checks reconcile to zero at the reported precision.
+
+**Stack** · SQL Server · T-SQL · Power BI · DAX · Star Schema
+
+[Repository and SQL queries](https://github.com/LuanGabriel12/contoso-retail-sql-analysis) · [Reconciliation report](https://github.com/LuanGabriel12/contoso-retail-sql-analysis/blob/main/reports/sql_dax_validation_report.md)
+
+<details>
+  <summary><strong>View the Power BI dashboard</strong></summary>
+<p>
+  <img src="./assets/contoso-retail-dashboard.png" alt="Contoso Retail executive dashboard in Power BI Desktop, showing sales, profit, channels and categories" width="760">
+  <br><sub>Actual Power BI Desktop report, using synthetic Contoso data. <a href="https://github.com/LuanGabriel12/contoso-retail-sql-analysis/blob/main/reports/01_powerbi_visao_executiva.png">Open full-size capture</a>.</sub>
+</p>
+</details>
+
+### 02 &nbsp; [Customer Churn Intelligence](https://github.com/LuanGabriel12/customer-churn-ml)
 
 **Problem** · Help prioritize customers at risk of leaving a subscription service.
 
-**Approach** · A leakage-aware scikit-learn pipeline, commercial risk analysis and a FastAPI service with validated individual and batch predictions.
+**Approach** · A leakage-aware scikit-learn pipeline, commercial risk analysis and a FastAPI service with four endpoints, including validated individual and batch predictions.
 
 **Evidence** · On the historical test split: **80.55% accuracy and 55.88% recall**. The repository documents 60 automated tests and explains the limits of the reused split and the model's false negatives.
 
@@ -44,69 +67,33 @@ AI &amp; Machine Learning undergraduate building projects across **machine learn
   <p><sub>Captured locally from the project's API documentation. This is not a hosted demo or a prediction result.</sub></p>
 </details>
 
-### 02 &nbsp; [AI Planning Reviewer](https://github.com/LuanGabriel12/ai-planning-reviewer)
+### 03 &nbsp; [AI Planning Reviewer](https://github.com/LuanGabriel12/ai-planning-reviewer)
 
 **Problem** · Explore how language models can help educators review fictional lesson plans for clarity and alignment.
 
-**Approach** · A local prototype with structured Zod validation, single-agent and multi-agent workflows, bounded tool use and a reproducible evaluation protocol.
+**Approach** · A local prototype with versioned prompts, structured Zod validation, single-agent and multi-agent workflows, bounded function calling and a reproducible evaluation protocol.
 
-**Evidence** · **72 automated tests with mocks** and a 12-case dry-run evaluation are documented. V2 has no public deployment; its tests do not establish live-model performance.
+**Evidence** · **72 automated tests** (with mocks for model interactions) and a 12-case fictional dry run are documented. V2 has no public deployment; its tests do not establish live-model performance.
 
 **Stack** · TypeScript · React · Gemini API · Zod · Vitest
 
 <a href="https://github.com/LuanGabriel12/ai-planning-reviewer/actions/workflows/ci.yml"><img src="https://github.com/LuanGabriel12/ai-planning-reviewer/actions/workflows/ci.yml/badge.svg?branch=main" alt="AI Planning Reviewer CI status"></a>
 &nbsp; [Repository and evaluation](https://github.com/LuanGabriel12/ai-planning-reviewer)
 
+<details>
+  <summary><strong>View the local V2 interface</strong></summary>
 <p>
   <img src="./assets/ai-planning-reviewer-v2.png" alt="AI Planning Reviewer V2 running locally with its built-in fictional lesson-plan example" width="560">
   <br><sub>V2 interface captured locally with the built-in fictional example; no model request was made for this capture.</sub>
 </p>
-
-### 03 &nbsp; [Contoso Retail Analytics](https://github.com/LuanGabriel12/contoso-retail-sql-analysis)
-
-**Problem** · Turn a large retail dataset into consistent sales, margin and channel analysis.
-
-**Approach** · T-SQL analysis, dimensional modeling and a three-page Power BI dashboard, with SQL-to-DAX reconciliation.
-
-**Evidence** · **3.41 million FactSales rows** from the synthetic Contoso dataset; the documented SQL and DAX controls reconcile with zero difference.
-
-**Stack** · SQL Server · T-SQL · Power BI · DAX · Star Schema
-
-[Repository and SQL queries](https://github.com/LuanGabriel12/contoso-retail-sql-analysis) · [Reconciliation report](https://github.com/LuanGabriel12/contoso-retail-sql-analysis/blob/main/reports/sql_dax_validation_report.md)
-
-<p>
-  <img src="./assets/contoso-retail-dashboard.png" alt="Contoso Retail executive dashboard in Power BI Desktop, showing sales, profit, channels and categories" width="760">
-  <br><sub>Actual Power BI Desktop report, using synthetic Contoso data. <a href="https://github.com/LuanGabriel12/contoso-retail-sql-analysis/blob/main/reports/01_powerbi_visao_executiva.png">Open full-size capture</a>.</sub>
-</p>
+</details>
 
 ## More projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/LuanGabriel12/adult-income-classification">Adult Income Classification</a></strong>
-      <p>Model evaluation, error analysis and fairness assessment on the Adult Census dataset.</p>
-      <p>Python · scikit-learn · Fairlearn<br>29 documented tests</p>
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/LuanGabriel12/online-retail-sales-analysis">Online Retail Sales Analysis</a></strong>
-      <p>Customer analytics and RFM segmentation with Decimal precision and reconciliation.</p>
-      <p>Python · Pandas<br>29 documented tests</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/LuanGabriel12/automacao-relatorio-vendas">Sales Automation Engine</a></strong>
-      <p>Sales reporting pipeline with validation and 11 reconciliation checks.</p>
-      <p>Python · Pandas<br>46 documented tests</p>
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/LuanGabriel12/planejamento-pedagogico-web">Planejamento Pedagógico Web</a></strong>
-      <p>Teaching-plan workflow prototype with simulated roles and local persistence.</p>
-      <p>React · TypeScript · <a href="https://planejamento-pedagogico-web.pages.dev/">V1 demo</a><br>V2 runs locally; no real authentication. Not for real school data.</p>
-    </td>
-  </tr>
-</table>
+- [Online Retail Sales Analysis](https://github.com/LuanGabriel12/online-retail-sales-analysis) · Analyzes customer value and repeat purchases on the public UCI dataset. Python and pandas pipeline: 4,338 identified customers in five RFM segments and 18 reconciliation checks.
+- [Sales Automation Engine](https://github.com/LuanGabriel12/automacao-relatorio-vendas) · Consolidates inconsistent sales CSVs. Python, pandas and Decimal; the sample run reconciles 36 valid and six rejected rows across 11 checks.
+- [Adult Income Classification](https://github.com/LuanGabriel12/adult-income-classification) · Educational study of model errors and fairness on historical Census data. Compares classifiers with scikit-learn and audits group metrics with Fairlearn; not intended for decisions about people.
+- [Planejamento Pedagógico Web](https://github.com/LuanGabriel12/planejamento-pedagogico-web) · React and TypeScript prototype for organizing 24 planning periods and simulating review roles. [Public V1 demo](https://planejamento-pedagogico-web.pages.dev/); V2 runs locally with fictional profiles and browser storage, not real authentication.
 
 ## Technology stack
 
@@ -119,18 +106,6 @@ AI &amp; Machine Learning undergraduate building projects across **machine learn
 **Software Engineering &amp; Testing**<br><img src="./assets/icons/fastapi.svg" alt="" width="22" height="22">&nbsp;FastAPI &nbsp; <img src="./assets/icons/react.svg" alt="" width="22" height="22">&nbsp;React &nbsp; <img src="./assets/icons/pytest.svg" alt="" width="22" height="22">&nbsp;Pytest &nbsp; <img src="./assets/icons/vitest.svg" alt="" width="22" height="22">&nbsp;Vitest &nbsp; · &nbsp; Pydantic / Zod
 
 **Development Tools &amp; Infrastructure**<br><img src="./assets/icons/git.svg" alt="" width="22" height="22">&nbsp;Git &nbsp; <img src="./assets/icons/githubactions.svg" alt="" width="22" height="22">&nbsp;GitHub Actions &nbsp; · &nbsp; Cloudflare Pages
-
-## GitHub activity
-
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=LuanGabriel12&amp;theme=transparent&amp;hide_border=true&amp;ring=42d5e8&amp;fire=9d8cf0&amp;currStreakLabel=42d5e8&amp;sideLabels=aabed1&amp;dates=aabed1&amp;currStreakNum=f3f9ff&amp;sideNums=f3f9ff">
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=LuanGabriel12&amp;theme=transparent&amp;hide_border=true&amp;ring=007e9b&amp;fire=6244bc&amp;currStreakLabel=007e9b&amp;sideLabels=3d5871&amp;dates=3d5871&amp;currStreakNum=10243b&amp;sideNums=10243b">
-    <img alt="GitHub contribution streak statistics for LuanGabriel12" src="https://streak-stats.demolab.com/?user=LuanGabriel12&amp;theme=transparent&amp;hide_border=true" width="495">
-  </picture>
-</p>
-
-<sub>Streak statistics are provided by a third-party service and reflect the contribution data it can access. See the <a href="https://github.com/LuanGabriel12">GitHub contribution graph</a> for the source activity.</sub>
 
 ---
 
