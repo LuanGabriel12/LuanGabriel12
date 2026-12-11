@@ -16,12 +16,12 @@
 
 AI &amp; Machine Learning student at **UNIASSELVI** (expected graduation: **July 2027**). My portfolio covers data analytics and BI, Python back-end development, API testing and applied machine learning.
 
-- **Open to:** internships (4 or 6 hours per day), and full-time trainee or junior roles.
+- **Open to:** internships and full-time trainee or junior roles.
 - **Location:** on-site or hybrid in Lages, SC; remote within Brazil.
 - **Start here:** [Contoso · SQL Server, Power BI and DAX](#01--contoso-retail-analytics) · [Churn · Python, FastAPI and tests](#02--customer-churn-intelligence) · [AI Planning Reviewer · TypeScript and Gemini](#03--ai-planning-reviewer).
 - **Internship experience:** worked on a predictive-maintenance prototype at Potenza Indústria using simulated data, C++/Arduino, PowerShell and Python. No industrial deployment.
 
-<sub>PT-BR: estágio de 4 ou 6 horas por dia, ou trainee e júnior em tempo integral. Presencial/híbrido em Lages/SC ou remoto no Brasil.</sub>
+<sub>PT-BR: estágio ou vagas de trainee e júnior em tempo integral. Presencial/híbrido em Lages/SC ou remoto no Brasil.</sub>
 
 ---
 
