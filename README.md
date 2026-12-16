@@ -18,7 +18,7 @@ AI &amp; Machine Learning student at **UNIASSELVI** (expected graduation: **July
 
 - **Open to:** internships and full-time trainee or junior roles.
 - **Location:** on-site or hybrid in Lages, SC; remote within Brazil.
-- **Start here:** [Contoso · SQL Server, Power BI and DAX](#01--contoso-retail-analytics) · [Churn · Python, FastAPI and tests](#02--customer-churn-intelligence) · [AI Planning Reviewer · TypeScript and Gemini](#03--ai-planning-reviewer).
+- **Start here:** [Contoso · SQL Server, Power BI and DAX](https://github.com/LuanGabriel12/contoso-retail-sql-analysis/pull/4) · [Churn · Python, FastAPI and tests](https://github.com/LuanGabriel12/customer-churn-ml/pull/8) · [AI Planning Reviewer · TypeScript and Gemini](https://github.com/LuanGabriel12/ai-planning-reviewer).
 - **Internship experience:** worked on a predictive-maintenance prototype at Potenza Indústria using simulated data, C++/Arduino, PowerShell and Python. No industrial deployment.
 
 <sub>PT-BR: estágio ou vagas de trainee e júnior em tempo integral. Presencial/híbrido em Lages/SC ou remoto no Brasil.</sub>
@@ -29,11 +29,11 @@ AI &amp; Machine Learning student at **UNIASSELVI** (expected graduation: **July
 
 ### 01 &nbsp; [Contoso Retail Analytics](https://github.com/LuanGabriel12/contoso-retail-sql-analysis)
 
-**Problem** · Turn a large retail dataset into consistent sales, margin and channel analysis.
+**Question** · Why did revenue fall 9.02% while unit sales grew 20.06% in the synthetic Contoso dataset?
 
-**Approach** · T-SQL analysis, dimensional modeling and a three-page Power BI dashboard, with SQL-to-DAX reconciliation.
+**Finding** · Changes in sales mix and lower revenue per unit within category and channel groups outweighed the volume gain. Revenue fell by USD 370.75 million. The decomposition is descriptive, not proof of price changes.
 
-**Evidence** · **3.41 million FactSales rows** from the synthetic Contoso dataset; the six documented SQL-to-DAX checks reconcile to zero at the reported precision.
+**Evidence from the open PR** · [Executive summary (PDF)](https://github.com/LuanGabriel12/contoso-retail-sql-analysis/blob/1b25b87e5486bc8a435b0c40d977897a09f4b0e8/reports/etapa06/resumo-executivo.pdf) · [198 SQL/DAX comparisons](https://github.com/LuanGabriel12/contoso-retail-sql-analysis/blob/1b25b87e5486bc8a435b0c40d977897a09f4b0e8/reports/etapa06/variant_measure/summary_original_and_variant.csv) · [PR #4](https://github.com/LuanGabriel12/contoso-retail-sql-analysis/pull/4)
 
 **Stack** · SQL Server · T-SQL · Power BI · DAX · Star Schema
 
@@ -43,7 +43,7 @@ AI &amp; Machine Learning student at **UNIASSELVI** (expected graduation: **July
   <summary><strong>View the Power BI dashboard</strong></summary>
 <p>
   <img src="./assets/contoso-retail-dashboard.png" alt="Contoso Retail executive dashboard in Power BI Desktop, showing sales, profit, channels and categories" width="760">
-  <br><sub>Actual Power BI Desktop report, using synthetic Contoso data. <a href="https://github.com/LuanGabriel12/contoso-retail-sql-analysis/blob/main/reports/01_powerbi_visao_executiva.png">Open full-size capture</a>.</sub>
+  <br><sub>Actual Power BI Desktop capture of the V2 report, using synthetic Contoso data. <a href="https://github.com/LuanGabriel12/contoso-retail-sql-analysis/blob/main/reports/01_powerbi_visao_executiva.png">Open full-size capture</a>.</sub>
 </p>
 </details>
 
@@ -53,7 +53,9 @@ AI &amp; Machine Learning student at **UNIASSELVI** (expected graduation: **July
 
 **Approach** · A leakage-aware scikit-learn pipeline, commercial risk analysis and a FastAPI service with four endpoints, including validated individual and batch predictions.
 
-**Evidence** · On the historical test split: **80.55% accuracy and 55.88% recall**. The repository documents 60 automated tests and explains the limits of the reused split and the model's false negatives.
+**Decision** · In an internal validation set of 1,409 customers, a lower threshold reduced missed churn cases from 174 to 70 but doubled the outreach list from 304 to 608. Simulated cost fell 17.89% under a 3:1 error cost ratio. The result uses twice the outreach capacity and does not measure retention impact.
+
+**Evidence from the open V3 PR** · [Decision analysis](https://github.com/LuanGabriel12/customer-churn-ml/blob/927afcfc63c1554afbbba3e640fe881f0207adb3/docs/V3_DECISAO.md) · [Demo screenshot](https://github.com/LuanGabriel12/customer-churn-ml/blob/927afcfc63c1554afbbba3e640fe881f0207adb3/docs/images/v3-desktop.png) · [PR #8](https://github.com/LuanGabriel12/customer-churn-ml/pull/8)
 
 **Stack** · Python · Pandas · scikit-learn · FastAPI · Pydantic · Pytest
 
