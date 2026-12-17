@@ -29,21 +29,19 @@ AI &amp; Machine Learning student at **UNIASSELVI** (expected graduation: **July
 
 ### 01 &nbsp; [Contoso Retail Analytics](https://github.com/LuanGabriel12/contoso-retail-sql-analysis)
 
-**Problem** · Turn a large retail dataset into consistent sales, margin and channel analysis.
+**Question** · Why did revenue fall 9.02% while unit sales grew 20.06% in the synthetic Contoso dataset?
 
-**Approach** · T-SQL analysis, dimensional modeling and a three-page Power BI dashboard, with SQL-to-DAX reconciliation.
+**Finding** · Changes in sales mix and lower revenue per unit within category and channel groups outweighed the volume gain. Revenue fell by USD 370.75 million. The decomposition is descriptive, not proof of price changes.
 
-**Evidence** · **3.41 million FactSales rows** from the synthetic Contoso dataset; the six documented SQL-to-DAX checks reconcile to zero at the reported precision.
+**Evidence** · [Project README](https://github.com/LuanGabriel12/contoso-retail-sql-analysis) · [Executive summary (PDF)](https://github.com/LuanGabriel12/contoso-retail-sql-analysis/blob/main/reports/etapa06/resumo-executivo.pdf) · [SQL/DAX reconciliation (198 checks)](https://github.com/LuanGabriel12/contoso-retail-sql-analysis/blob/main/reports/etapa06/variant_measure/summary_original_and_variant.csv)
 
 **Stack** · SQL Server · T-SQL · Power BI · DAX · Star Schema
-
-[Repository and SQL queries](https://github.com/LuanGabriel12/contoso-retail-sql-analysis) · [Reconciliation report](https://github.com/LuanGabriel12/contoso-retail-sql-analysis/blob/main/reports/sql_dax_validation_report.md)
 
 <details>
   <summary><strong>View the Power BI dashboard</strong></summary>
 <p>
   <img src="./assets/contoso-retail-dashboard.png" alt="Contoso Retail executive dashboard in Power BI Desktop, showing sales, profit, channels and categories" width="760">
-  <br><sub>Actual Power BI Desktop report, using synthetic Contoso data. <a href="https://github.com/LuanGabriel12/contoso-retail-sql-analysis/blob/main/reports/01_powerbi_visao_executiva.png">Open full-size capture</a>.</sub>
+  <br><sub>Actual Power BI Desktop capture of the V2 report, using synthetic Contoso data. <a href="https://github.com/LuanGabriel12/contoso-retail-sql-analysis/blob/main/reports/01_powerbi_visao_executiva.png">Open full-size capture</a>.</sub>
 </p>
 </details>
 
@@ -53,18 +51,17 @@ AI &amp; Machine Learning student at **UNIASSELVI** (expected graduation: **July
 
 **Approach** · A leakage-aware scikit-learn pipeline, commercial risk analysis and a FastAPI service with four endpoints, including validated individual and batch predictions.
 
-**Evidence** · On the historical test split: **80.55% accuracy and 55.88% recall**. The repository documents 60 automated tests and explains the limits of the reused split and the model's false negatives.
+**Decision** · In an internal validation set of 1,409 customers, lowering the threshold from 50% to 24% reduced missed churn cases from 174 to 70 but doubled the outreach list from 304 to 608. Simulated cost fell 17.89% under a 3:1 missed-churn-to-false-alert cost ratio. The result uses twice the outreach capacity and does not measure retention impact.
+
+**V3 evidence** · [V3 README and local demo](https://github.com/LuanGabriel12/customer-churn-ml) · [Decision metrics (CSV)](https://github.com/LuanGabriel12/customer-churn-ml/blob/main/reports/decision/comparison.csv) · [Methodology](https://github.com/LuanGabriel12/customer-churn-ml/blob/main/docs/V3_DECISAO.md)
 
 **Stack** · Python · Pandas · scikit-learn · FastAPI · Pydantic · Pytest
 
-<a href="https://github.com/LuanGabriel12/customer-churn-ml/actions/workflows/ci.yml"><img src="https://github.com/LuanGabriel12/customer-churn-ml/actions/workflows/ci.yml/badge.svg?branch=main" alt="Customer Churn CI status"></a>
-&nbsp; [Repository and methodology](https://github.com/LuanGabriel12/customer-churn-ml) · [API reference](https://github.com/LuanGabriel12/customer-churn-ml/blob/main/docs/API_REFERENCE.md)
-
 <details>
-  <summary><strong>View the real API documentation</strong></summary>
+  <summary><strong>View the local V3 simulator</strong></summary>
   <br>
-  <img src="./assets/customer-churn-api.png" alt="Customer Churn Intelligence Swagger UI showing four documented API endpoints" width="760">
-  <p><sub>Captured locally from the project's API documentation. This is not a hosted demo or a prediction result.</sub></p>
+  <img src="https://raw.githubusercontent.com/LuanGabriel12/customer-churn-ml/main/docs/images/v3-desktop.png" alt="Local Customer Churn V3 simulator with fictional profiles and a comparison of the two outreach thresholds" width="760">
+  <p><sub>Captured from the local application at the 24% threshold. This is not a hosted demo. <a href="https://github.com/LuanGabriel12/customer-churn-ml/blob/main/docs/images/v3-desktop.png">Open full-size capture</a>.</sub></p>
 </details>
 
 ### 03 &nbsp; [AI Planning Reviewer](https://github.com/LuanGabriel12/ai-planning-reviewer)
